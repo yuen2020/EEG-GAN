@@ -1,0 +1,4 @@
+.venv-eeggan/
+.venv/
+__pycache__/
+*.pyc
